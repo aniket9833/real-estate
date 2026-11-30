@@ -10,6 +10,7 @@ import { StatusBadge } from '@/components/property/status-badge';
 import { VerifiedStamp } from '@/components/shared/verified-stamp';
 import { PropertyGallery } from '@/components/property/property-gallery';
 import { PropertyCTA } from '@/components/property/property-cta';
+import { PropertyShareButton } from '@/components/property/property-share-button';
 
 interface PropertyDetail {
   _id: { toString(): string };
@@ -101,12 +102,15 @@ export default async function PropertyDetailPage({ params }: Props) {
             <h1 className="font-display text-3xl md:text-4xl text-primary leading-tight">
               {property.title}
             </h1>
-            <div className="mt-2 flex items-center gap-1.5 text-muted">
-              <MapPin className="h-4 w-4" />
-              {property.location.area}, {property.location.city}
-              {property.location.landmark
-                ? ` — near ${property.location.landmark}`
-                : ''}
+            <div className="mt-2 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-1.5 text-muted">
+                <MapPin className="h-4 w-4 shrink-0" />
+                {property.location.area}, {property.location.city}
+                {property.location.landmark
+                  ? ` — near ${property.location.landmark}`
+                  : ''}
+              </div>
+              <PropertyShareButton title={property.title} />
             </div>
 
             <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-4">
