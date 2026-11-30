@@ -1,6 +1,7 @@
 'use client';
 
 import * as React from 'react';
+import Image from 'next/image';
 import { useFormStatus } from 'react-dom';
 import { useEffect } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
@@ -41,9 +42,13 @@ function AdminLoginForm() {
     <div className="min-h-screen bg-primary flex items-center justify-center px-4">
       <div className="w-full max-w-sm rounded-2xl bg-surface p-8 shadow-soft">
         <div className="flex items-center gap-2.5 mb-6">
-          <span className="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-accent-light font-display text-lg italic">
-            A
-          </span>
+          <Image
+            src="/images/logo.jpeg"
+            alt=""
+            width={40}
+            height={40}
+            className="h-10 w-10 rounded-lg object-cover"
+          />
           <div>
             <div className="font-display text-lg text-primary leading-none">
               AVASYA
