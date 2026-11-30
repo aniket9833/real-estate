@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { redirect } from 'next/navigation';
 import { LayoutDashboard, Building2, Inbox } from 'lucide-react';
 import { getCurrentAdmin } from '@/lib/session';
@@ -22,9 +23,13 @@ export default async function AdminLayout({
     <div className="min-h-screen flex bg-background">
       <aside className="hidden md:flex w-64 shrink-0 flex-col border-r border-border bg-surface">
         <div className="h-16 flex items-center gap-2.5 px-6 border-b border-border">
-          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-accent-light font-display italic">
-            A
-          </span>
+          <Image
+            src="/images/logo.jpeg"
+            alt=""
+            width={40}
+            height={40}
+            className="h-10 w-10 rounded-lg object-cover"
+          />
           <span className="font-display text-primary">AVASYA</span>
         </div>
         <nav className="flex-1 p-4 space-y-1">
@@ -46,9 +51,18 @@ export default async function AdminLayout({
 
       {/* Mobile top bar */}
       <div className="md:hidden fixed top-0 inset-x-0 z-40 h-14 bg-surface border-b border-border flex items-center justify-between px-4">
-        <span className="font-display text-primary text-sm">
-          AVASYA — Admin
-        </span>
+        <div className="flex items-center gap-2">
+          <Image
+            src="/images/logo.jpeg"
+            alt=""
+            width={32}
+            height={32}
+            className="h-8 w-8 rounded-md object-cover"
+          />
+          <span className="font-display text-primary text-sm">
+            AVASYA — Admin
+          </span>
+        </div>
         <AdminLogoutButton compact />
       </div>
       <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 h-16 bg-surface border-t border-border flex items-center justify-around">
