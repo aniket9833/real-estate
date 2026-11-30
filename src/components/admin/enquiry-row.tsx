@@ -30,7 +30,7 @@ export function EnquiryRow({ enquiry }: { enquiry: Enquiry }) {
     enquiry.propertyTitleSnapshot
       ? ` about "${enquiry.propertyTitleSnapshot}"`
       : ''
-  } with AVASYA Consultants. `;
+  } with AVASYA Land and Home. `;
 
   return (
     <tr className="border-t border-border align-top">

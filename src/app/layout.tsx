@@ -32,8 +32,8 @@ const siteUrl =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'AVASYA Consultants | Trusted Land & Home Deals in Akola',
-    template: '%s | AVASYA Consultants',
+    default: 'AVASYA Land and Home | Trusted Land & Home Deals in Akola',
+    template: '%s | AVASYA Land and Home',
   },
   description:
     'Verified plots, honest guidance, clear documentation. Helping you invest safely in your dream property in Akola, Maharashtra.',
@@ -46,10 +46,10 @@ export const metadata: Metadata = {
     'Malkapur plots',
   ],
   openGraph: {
-    title: 'AVASYA Consultants | Trusted Land & Home Deals in Akola',
+    title: 'AVASYA Land and Home | Trusted Land & Home Deals in Akola',
     description: 'Verified plots, honest guidance, clear documentation.',
     url: siteUrl,
-    siteName: 'AVASYA Consultants',
+    siteName: 'AVASYA Land and Home',
     locale: 'en_IN',
     type: 'website',
   },

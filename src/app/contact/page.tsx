@@ -15,7 +15,7 @@ import { siteConfig } from '@/lib/site-config';
 export const metadata: Metadata = {
   title: 'Contact Us',
   description:
-    'Get in touch with AVASYA Consultants — call, WhatsApp, or send an enquiry.',
+    'Get in touch with AVASYA Land and Home — call, WhatsApp, or send an enquiry.',
 };
 
 export default function ContactPage() {

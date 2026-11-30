@@ -57,7 +57,7 @@ export function Footer() {
               <Clock className="h-4 w-4 mt-0.5 shrink-0 text-accent-light" />
               <span>{siteConfig.officeHours}</span>
             </li>
-            <li>
+            <li className="flex items-center gap-3">
               <a
                 href="https://www.instagram.com/avasyaproperty?utm_source=qr&igsh=MWg5NnY0Y3NiMWUzZQ=="
                 target="_blank"
@@ -80,6 +80,22 @@ export function Footer() {
                   <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" />
                 </svg>
               </a>
+              <a
+                href="https://www.linkedin.com/in/avasya-land-and-home-12404b419/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                className="inline-flex text-primary-foreground/80 hover:text-accent-light transition-colors"
+              >
+                <svg
+                  aria-hidden="true"
+                  className="h-4 w-4"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.89 1.63-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0z" />
+                </svg>
+              </a>
             </li>
           </ul>
         </div>
@@ -87,7 +103,7 @@ export function Footer() {
       <div className="border-t border-primary-foreground/15">
         <div className="container py-5 flex flex-col sm:flex-row justify-between gap-2 text-xs text-primary-foreground/55">
           <span>
-            © {new Date().getFullYear()} AVASYA Consultants. All rights
+            © {new Date().getFullYear()} AVASYA Land and Home. All rights
             reserved.
           </span>
           <span>Serving Akola & surrounding areas, Maharashtra.</span>

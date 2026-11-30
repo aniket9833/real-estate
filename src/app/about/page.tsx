@@ -10,7 +10,7 @@ import {
 export const metadata: Metadata = {
   title: 'About Us',
   description:
-    'Meet the consultant behind AVASYA Consultants and our approach to honest, transparent property deals in Akola.',
+    'Meet the consultant behind AVASYA Land and Home and our approach to honest, transparent property deals in Akola.',
 };
 
 const values = [
@@ -46,9 +46,9 @@ export default function AboutPage() {
             Local expertise, built on personal trust
           </h1>
           <p className="mt-4 text-primary-foreground/80 max-w-xl leading-relaxed">
-            AVASYA Consultants was started with a simple idea: buying land or a
-            home in Akola should feel safe, clear, and personal — not confusing
-            or rushed.
+            AVASYA Land and Home was started with a simple idea: buying land or
+            a home in Akola should feel safe, clear, and personal — not
+            confusing or rushed.
           </p>
         </div>
       </section>
