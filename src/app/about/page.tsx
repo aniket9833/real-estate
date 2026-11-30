@@ -54,11 +54,11 @@ export default function AboutPage() {
       </section>
 
       <section className="container section-pad grid md:grid-cols-2 gap-10 items-center">
-        <div className="relative aspect-[4/5] rounded-2xl bg-primary/5 border border-border overflow-hidden">
+        {/* <div className="relative aspect-[4/5] rounded-2xl bg-primary/5 border border-border overflow-hidden">
           <div className="absolute inset-0 flex items-center justify-center text-muted text-sm text-center px-8">
             [ Owner photo placeholder ]
           </div>
-        </div>
+        </div> */}
         <div>
           <span className="eyebrow">The Consultant</span>
           <h2 className="mt-2 font-display text-3xl text-primary">
@@ -103,11 +103,11 @@ export default function AboutPage() {
                 </p>
               </div>
             </div>
-            <div className="order-1 md:order-2 relative aspect-[4/3] rounded-2xl bg-primary/5 border border-border overflow-hidden">
+            {/* <div className="order-1 md:order-2 relative aspect-[4/3] rounded-2xl bg-primary/5 border border-border overflow-hidden">
               <div className="absolute inset-0 flex items-center justify-center text-muted text-sm text-center px-8">
                 [ Office photo placeholder ]
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
